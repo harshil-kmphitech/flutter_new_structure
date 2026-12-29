@@ -43,7 +43,6 @@ flutter {
     source = "../.."
 }
 
-
 tasks.named("preBuild") {
 }
 
